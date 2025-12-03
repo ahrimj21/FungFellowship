@@ -1,0 +1,65 @@
+[
+    {
+      "name": "SF Department of Public Health – Opiate Safety Project",
+      "category": "Narcan Access",
+      "address": "1380 Howard St, San Francisco, CA",
+      "lat": 37.77126,
+      "lng": -122.41668,
+      "website": "https://www.sfdph.org"
+    },
+    {
+      "name": "Walgreens (Multiple Bay Area Locations)",
+      "category": "Narcan Access",
+      "address": "Various locations in SF, Oakland, and Alameda County",
+      "lat": 37.7749,
+      "lng": -122.4194
+    },
+    {
+      "name": "CVS Pharmacy (Multiple Locations)",
+      "category": "Narcan Access",
+      "address": "Various locations in SF, Oakland, and Alameda County",
+      "lat": 37.7749,
+      "lng": -122.4194
+    },
+    {
+      "name": "Safeway Pharmacy (Multiple Locations)",
+      "category": "Narcan Access",
+      "address": "Various locations in SF, Oakland, and Alameda County",
+      "lat": 37.7749,
+      "lng": -122.4194
+    },
+  
+    {
+      "name": "Highland Hospital",
+      "category": "Emergency / Narcan Access",
+      "address": "1411 E 31st St, Oakland, CA",
+      "lat": 37.79746,
+      "lng": -122.24236,
+      "website": "https://highlandhospital.org"
+    },
+    {
+      "name": "West Oakland Health Center",
+      "category": "Harm Reduction / Health Center",
+      "address": "700 Adeline St, Oakland, CA",
+      "lat": 37.80075,
+      "lng": -122.28868,
+      "website": "https://www.westoaklandhealth.org"
+    },
+    {
+      "name": "Roots Community Health Center",
+      "category": "Harm Reduction / Health Center",
+      "address": "9925 International Blvd, Oakland, CA",
+      "lat": 37.74342,
+      "lng": -122.16477,
+      "website": "https://rootsclinic.org"
+    },
+    {
+      "name": "Alameda County Safe Drug Disposal",
+      "category": "Disposal Site",
+      "address": "Various drop-off locations throughout Alameda County",
+      "lat": 37.7652,
+      "lng": -122.2416,
+      "website": "https://acgov.org/safedisposal"
+    }
+  ]
+  

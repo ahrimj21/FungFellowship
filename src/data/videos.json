@@ -1,0 +1,61 @@
+{
+  "foundations": [
+    {
+      "title": "Evidence-Based Strategies for Preventing Opioid Overdose",
+      "url": "https://www.youtube.com/embed/hao4jH1JzLQ"
+    },
+    {
+      "title": "Opioid Overdose: Risk Factors, Treatment, and Prevention",
+      "url": "https://www.youtube.com/embed/ZFnXLO692dk"
+    }
+  ],
+
+  "recognizing": [
+    {
+      "title": "Opioid Addiction: Signs, Symptoms, and Treatment",
+      "url": "https://www.youtube.com/embed/Qa4v80LdM1w"
+    },
+    {
+      "title": "How to Recognize and Treat an Opiate Overdose",
+      "url": "https://www.youtube.com/embed/O-XfGu_Iq14"
+    },
+    {
+      "title": "How Naloxone Saves Lives in Opioid Overdose",
+      "url": "https://www.youtube.com/embed/zWe_lPniEq4"
+    }
+  ],
+
+  "science": [
+    {
+      "title": "This Is What Happens to Your Brain on Opioids",
+      "url": "https://www.youtube.com/embed/NDVV_M__CSI"
+    },
+    {
+      "title": "The Science of Opioid Addiction and Treatment",
+      "url": "https://www.youtube.com/embed/0Gnj-DKlbd4"
+    },
+    {
+      "title": "Drug Addiction: How Opioids Like Fentanyl Work",
+      "url": "https://www.youtube.com/embed/-RF9vg5tbpo"
+    },
+    {
+      "title": "Susan's Brain: The Science of Addiction",
+      "url": "https://www.youtube.com/embed/pe5loX720Rk"
+    }
+  ],
+
+  "healing": [
+    {
+      "title": "Opioids in Construction — Part 3: Pathways to Recovery",
+      "url": "https://www.youtube.com/embed/gsgbUQ2nKsE"
+    },
+    {
+      "title": "Medication for Opioid Use Disorder",
+      "url": "https://www.youtube.com/embed/jn3EsvHlvMo"
+    },
+    {
+      "title": "Opioid Withdrawal",
+      "url": "https://www.youtube.com/embed/2M6jkWutyh0"
+    }
+  ]
+}

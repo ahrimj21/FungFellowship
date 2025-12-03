@@ -1,0 +1,25 @@
+/* GLOBAL FULL-WIDTH FIX */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+}
+
+/* Remove max width constraints */
+#root {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* Ensure full-width navbar and tabs */
+nav, header, section, div {
+  box-sizing: border-box;
+}
+
+.read-the-docs {
+  color: #888;
+}
